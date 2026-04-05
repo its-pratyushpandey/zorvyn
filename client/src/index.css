@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  :root {
+    color-scheme: dark;
+  }
+  body {
+    @apply font-sans antialiased bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-100;
+  }
+
+  html.dark body {
+    background-color: #020817;
+    background-image:
+      radial-gradient(circle at 12% 14%, rgba(34, 211, 238, 0.12) 0%, rgba(34, 211, 238, 0) 34%),
+      radial-gradient(circle at 82% 8%, rgba(59, 130, 246, 0.16) 0%, rgba(59, 130, 246, 0) 36%),
+      linear-gradient(90deg, #020817 0%, #031334 48%, #020817 100%);
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  .app-shell-bg {
+    @apply bg-slate-50 dark:bg-transparent;
+  }
+
+  .app-shell-grid {
+    background-image:
+      linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+    background-size: 72px 72px;
+  }
+
+  html.dark .app-shell-grid {
+    background-image:
+      linear-gradient(rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(56, 189, 248, 0.05) 1px, transparent 1px);
+  }
+
+  .access-page-bg {
+    background-color: #020817;
+    background-image:
+      radial-gradient(circle at 10% 14%, rgba(34, 211, 238, 0.2) 0%, rgba(34, 211, 238, 0) 33%),
+      radial-gradient(circle at 85% 90%, rgba(59, 130, 246, 0.2) 0%, rgba(59, 130, 246, 0) 36%),
+      linear-gradient(110deg, #020817 0%, #04173a 52%, #020817 100%);
+  }
+
+  .access-page-grid {
+    background-image:
+      linear-gradient(rgba(125, 211, 252, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(125, 211, 252, 0.06) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+}

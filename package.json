@@ -1,0 +1,26 @@
+{
+  "name": "finance-dashboard-mern",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c green,cyan \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "clean": "node scripts/clean.js",
+    "clean:vite": "node scripts/clean-vite.js",
+    "clean:all": "npm run clean && npm run clean:vite",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server run start",
+    "seed:admin": "npm --prefix server run seed:admin",
+    "seed:demo": "npm --prefix server run seed:demo",
+    "seed:quickstart": "npm --prefix server run seed:quickstart",
+    "lint": "npm --prefix server run lint && npm --prefix client run lint",
+    "test": "npm --prefix server run test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}

@@ -1,0 +1,55 @@
+# --- Dependencies ---
+node_modules/
+**/node_modules/
+
+# --- Logs ---
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# --- Environment / secrets ---
+# Never commit real env files.
+.env
+.env.*
+
+# Keep examples committed.
+!.env.example
+!**/.env.example
+
+# --- Build outputs ---
+dist/
+build/
+.out/
+.next/
+
+# Vite / bundler caches
+**/.vite/
+**/.cache/
+.eslintcache
+
+# --- Tests / coverage ---
+coverage/
+.nyc_output/
+**/.jest-cache/
+
+# --- Runtime / temp ---
+tmp/
+temp/
+*.pid
+*.pid.lock
+
+# --- Vercel ---
+.vercel/
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace

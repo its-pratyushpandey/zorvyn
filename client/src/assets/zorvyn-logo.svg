@@ -1,0 +1,13 @@
+<svg width="720" height="160" viewBox="0 0 720 160" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMinYMid meet">
+  <defs>
+    <linearGradient id="metal" x1="16" y1="12" x2="553" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F3F4F6" />
+      <stop offset="0.56" stop-color="#C7CDD7" />
+      <stop offset="1" stop-color="#9AA2AF" />
+    </linearGradient>
+  </defs>
+  <path d="M17 53C62 87 121 93 182 63V20C130 49 75 52 17 29V53Z" fill="url(#metal)" />
+  <path d="M81 97C118 83 166 82 219 98C176 106 141 124 124 152V115C113 108 98 102 81 97Z" fill="url(#metal)" />
+  <text x="238" y="102" fill="url(#metal)" font-family="Segoe UI, Sora, Arial, sans-serif" font-size="96" font-weight="500" letter-spacing="0.4">zorvyn</text>
+  <text x="500" y="136" fill="#B6BCC7" font-family="Segoe UI, Sora, Arial, sans-serif" font-size="54" font-weight="400">fintech</text>
+</svg>
